@@ -495,3 +495,255 @@ a.project-image:hover img { transform: scale(1.018); }
   .social-panel { flex-direction: column; max-width: 300px; }
   .footer-links { flex-wrap: wrap; justify-content: center; }
 }
+
+
+```css
+/* =========================================
+   FEATURED PROJECTS – PROFESSIONAL LAYOUT
+   ========================================= */
+
+/* Wider projects section */
+#projects .section-inner {
+    width: min(1500px, calc(100% - 64px));
+    max-width: 1500px;
+    margin-inline: auto;
+}
+
+/* Section heading */
+#projects .section-head {
+    margin-bottom: 34px;
+}
+
+#projects .section-head h2 {
+    font-size: clamp(2rem, 3vw, 2.8rem);
+    letter-spacing: -1.5px;
+}
+
+#projects .section-head p {
+    max-width: 680px;
+    line-height: 1.7;
+    color: #aabbd0;
+    font-size: 1rem;
+}
+
+/* Four equal columns */
+#projects .project-grid-three {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* Equal-height project cards */
+#projects .project-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    background: #0d192b;
+    border: 1px solid rgba(141, 167, 255, 0.14);
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* Subtle hover */
+#projects .project-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(108, 142, 255, 0.65);
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* Consistent project image area */
+#projects .project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #14243a;
+    flex-shrink: 0;
+}
+
+#projects .project-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+
+#projects .project-card:hover .project-image img {
+    transform: scale(1.035);
+}
+
+/* Project content */
+#projects .project-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 22px 20px 20px;
+    min-width: 0;
+}
+
+/* Project category */
+#projects .project-type,
+#projects .featured-badge {
+    display: block;
+    margin-bottom: 12px;
+    color: #6c8eff;
+    font-size: 0.72rem;
+    font-weight: 750;
+    letter-spacing: 0.8px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+/* Featured NT project badge */
+#projects .featured-badge {
+    color: #43d9e8;
+}
+
+/* Project titles */
+#projects .project-body h3 {
+    margin: 0 0 12px;
+    color: #f4f7ff;
+    font-size: 1.12rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.25px;
+}
+
+/* Project summaries */
+#projects .project-summary {
+    margin: 0 0 15px;
+    color: #8da7ff;
+    font-size: 0.91rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* Technology tags */
+#projects .chip-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 15px;
+}
+
+#projects .chip-wrap span {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 9px;
+    border: 1px solid rgba(141, 167, 255, 0.17);
+    border-radius: 7px;
+    background: rgba(108, 142, 255, 0.06);
+    color: #d0dcf5;
+    font-size: 0.72rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* Project descriptions */
+#projects .project-description {
+    margin: 0 0 18px;
+    color: #b4c3d8;
+    font-size: 0.86rem;
+    line-height: 1.75;
+}
+
+/* Project buttons aligned at bottom */
+#projects .project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+    width: fit-content;
+    margin-top: auto;
+    padding: 10px 15px;
+    border: 1px solid rgba(141, 167, 255, 0.22);
+    border-radius: 30px;
+    background: rgba(108, 142, 255, 0.07);
+    color: #f4f7ff;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+#projects .project-button:hover {
+    background: #6c8eff;
+    border-color: #6c8eff;
+    color: #07111f;
+}
+
+/* Capstone project footer */
+#projects .project-footer {
+    margin-top: auto;
+    padding-top: 5px;
+}
+
+#projects .project-status {
+    display: inline-flex;
+    padding: 9px 12px;
+    border: 1px solid rgba(141, 167, 255, 0.2);
+    border-radius: 30px;
+    color: #e1eaff;
+    font-size: 0.76rem;
+    font-weight: 650;
+}
+
+#projects .confidential {
+    margin: 10px 0 0;
+    color: #8496b0;
+    font-size: 0.76rem;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+/* Remove special sizing from featured card */
+#projects .project-featured {
+    grid-column: auto;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+/* Smaller laptops */
+@media (max-width: 1200px) {
+    #projects .project-grid-three {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+}
+
+/* Tablets and mobile */
+@media (max-width: 650px) {
+    #projects .section-inner {
+        width: calc(100% - 36px);
+    }
+
+    #projects .project-grid-three {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    #projects .project-body {
+        padding: 19px;
+    }
+
+    #projects .project-body h3 {
+        font-size: 1.08rem;
+    }
+
+    #projects .project-image {
+        aspect-ratio: 16 / 9;
+    }
+}
+```
