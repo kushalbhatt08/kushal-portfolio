@@ -632,4 +632,55 @@ a.project-image:hover img { transform: scale(1.018); }
     width: 44px;
     height: 44px;
   }
+
+
+  /* =================================
+   PROFILE CARD – BALANCED SQUARE PHOTO
+================================= */
+
+.hero-profile-card {
+    width: 390px;
+    max-width: 100%;
+    padding: 14px;
+    box-sizing: border-box;
+}
+
+/* Square photo frame */
+.hero-profile-card .photo-shell {
+    width: 100%;
+    height: 360px !important;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 20px;
+    flex-shrink: 0;
+}
+
+/* Image sizing */
+.hero-profile-card .photo-shell img {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 20px;
+}
+
+/* Profile details spacing */
+.hero-profile-card .profile-details {
+    margin-top: 14px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 480px) {
+    .hero-profile-card {
+        width: 100%;
+    }
+
+    .hero-profile-card .photo-shell {
+        height: auto !important;
+        aspect-ratio: 1 / 1;
+    }
+}
+  
 }
