@@ -633,3 +633,103 @@ a.project-image:hover img { transform: scale(1.018); }
         gap: 14px !important;
     }
 }
+
+
+```css
+/* =========================================
+   SQUARE PROFILE PHOTO
+========================================= */
+
+.photo-shell {
+    width: 290px !important;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 20px !important;
+}
+
+.photo-shell img {
+    display: block;
+    width: 100% !important;
+    height: 290px !important;
+    aspect-ratio: 1 / 1;
+    object-fit: cover !important;
+    object-position: center 22% !important;
+    border-radius: 18px !important;
+}
+
+
+/* =========================================
+   LARGER SOCIAL BUTTONS
+========================================= */
+
+.hero-social-icons {
+    display: flex !important;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px !important;
+    margin-top: 26px !important;
+}
+
+.hero-social-item {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 10px !important;
+    padding: 10px 15px !important;
+    border: 1px solid rgba(141, 167, 255, 0.25);
+    border-radius: 10px;
+    background: rgba(13, 25, 43, 0.8);
+    color: #DCE5F5 !important;
+    font-size: 15px !important;
+    font-weight: 650 !important;
+    transition: all 0.2s ease;
+}
+
+.hero-social-item:hover {
+    border-color: #6C8EFF;
+    background: rgba(108, 142, 255, 0.13);
+    color: #FFFFFF !important;
+    transform: translateY(-2px);
+}
+
+.hero-social-icon {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 34px !important;
+    height: 34px !important;
+    min-width: 34px !important;
+    border: 1px solid rgba(141, 167, 255, 0.25);
+    border-radius: 8px !important;
+    background: rgba(108, 142, 255, 0.12);
+}
+
+.hero-social-icon svg {
+    width: 19px !important;
+    height: 19px !important;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+    .photo-shell {
+        width: 260px !important;
+        margin: 0 auto;
+    }
+
+    .photo-shell img {
+        height: 260px !important;
+    }
+
+    .hero-social-icons {
+        gap: 10px !important;
+    }
+
+    .hero-social-item {
+        padding: 8px 11px !important;
+        font-size: 14px !important;
+    }
+}
+```
