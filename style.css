@@ -684,3 +684,60 @@ a.project-image:hover img { transform: scale(1.018); }
 }
   
 }
+
+
+/* =========================================
+   FINAL HERO PROFILE PHOTO — LARGE SQUARE
+========================================= */
+
+.hero-profile-card {
+    width: 410px !important;
+    max-width: 100%;
+    padding: 14px !important;
+}
+
+.photo-shell {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    overflow: hidden;
+    border-radius: 20px !important;
+}
+
+.photo-shell img {
+    display: block;
+    width: 100% !important;
+    height: 360px !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    object-position: center 22% !important;
+    border-radius: 18px !important;
+}
+
+/* Keep nationality and visa details below the photo */
+.profile-details {
+    margin-top: 14px !important;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .hero-profile-card {
+        width: 340px !important;
+        margin: 0 auto;
+    }
+
+    .photo-shell img {
+        height: 310px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-profile-card {
+        width: 100% !important;
+    }
+
+    .photo-shell img {
+        height: auto !important;
+        aspect-ratio: 1 / 1 !important;
+    }
+}
