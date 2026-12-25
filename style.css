@@ -558,3 +558,78 @@ a.project-image:hover img { transform: scale(1.018); }
   .social-panel { flex-direction: column; max-width: 300px; }
   .footer-links { flex-wrap: wrap; justify-content: center; }
 }
+
+
+
+/* =====================================
+   HERO PHOTO — SQUARE FORMAT
+===================================== */
+
+.photo-shell img {
+    width: 100% !important;
+    aspect-ratio: 1 / 1 !important;
+    height: auto !important;
+    object-fit: cover !important;
+    object-position: center 25% !important;
+    display: block;
+    border-radius: 18px !important;
+}
+
+/* Keep the photo area square */
+.photo-shell {
+    width: 280px !important;
+    max-width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+/* =====================================
+   HERO SOCIAL LINKS — LARGER
+===================================== */
+
+.hero-social-icons {
+    display: flex !important;
+    align-items: center;
+    gap: 22px !important;
+    margin-top: 22px !important;
+    flex-wrap: wrap;
+}
+
+.hero-social-item {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 10px !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+    padding: 8px 4px !important;
+}
+
+.hero-social-icon {
+    width: 38px !important;
+    height: 38px !important;
+    min-width: 38px !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50% !important;
+}
+
+.hero-social-icon svg {
+    width: 19px !important;
+    height: 19px !important;
+}
+
+/* =====================================
+   RESPONSIVE PHOTO SIZE
+===================================== */
+
+@media (max-width: 768px) {
+    .photo-shell {
+        width: 250px !important;
+        margin: 0 auto;
+    }
+
+    .hero-social-icons {
+        gap: 14px !important;
+    }
+}
