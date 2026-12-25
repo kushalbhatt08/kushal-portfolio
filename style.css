@@ -513,3 +513,137 @@ a.project-image:hover img { transform: scale(1.018); }
   .social-panel { flex-direction: column; max-width: 300px; }
   .footer-links { flex-wrap: wrap; justify-content: center; }
 }
+
+/* =========================================
+   PROFILE CARD - PHOTO & PERSONAL DETAILS
+========================================= */
+
+.profile-card {
+  width: 100%;
+  max-width: 370px;
+  margin: 0 auto;
+  padding: 14px;
+  border: 1px solid #526fc5;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #0d1c35, #071326 75%);
+  box-shadow:
+    0 0 0 1px rgba(108, 142, 255, 0.12),
+    0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile photo */
+
+.profile-photo {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #6c8eff;
+  border-radius: 20px;
+  background: #f4f4f4;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+/* Details container */
+
+.profile-details {
+  padding: 18px 10px 8px;
+}
+
+/* Individual detail row */
+
+.profile-detail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+}
+
+.profile-detail-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(108, 142, 255, 0.16);
+  color: #8da7ff;
+}
+
+.profile-detail-icon svg {
+  width: 23px;
+  height: 23px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Detail text */
+
+.profile-detail-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-detail-text span {
+  color: #9aabc5;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.profile-detail-text strong {
+  color: #f1f5ff;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.profile-detail-text small {
+  color: #aebed3;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Divider */
+
+.profile-divider {
+  height: 1px;
+  margin: 8px 0;
+  background: rgba(141, 167, 255, 0.22);
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 768px) {
+  .profile-card {
+    max-width: 340px;
+    margin: 30px auto 0;
+  }
+
+  .profile-photo img {
+    height: 310px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    max-width: 100%;
+  }
+
+  .profile-photo img {
+    height: 290px;
+  }
+
+  .profile-detail-text strong {
+    font-size: 14px;
+  }
+}
